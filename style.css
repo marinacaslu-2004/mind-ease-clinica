@@ -1,0 +1,209 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: #9ac9b7;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color: aqua;
+    padding: 10px 20px 0px;
+}
+.header {
+    background-color: #549378;
+    min-height: 100px;
+}
+.header h1 {
+    color: #d8d8cc;
+    margin: 20px;
+}
+
+.content {
+    background-color: white;
+    min-height: 500px;
+    padding: 20px;
+}
+
+/* --- Estilos Gerais de Conteúdo --- */
+.conteudo {
+    padding: 40px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.conteudo h2 {
+    color: #2c3e50;
+    border-left: 5px solid #4A90E2;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+/* --- Layout da Página Sobre (Grid) --- */
+.abordagens-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border-top: 4px solid #4A90E2;
+}
+
+/* --- Imagens Diferentes no Header --- */
+
+/* No HTML da página Sobre, use: <div class="header sobre"> */
+.header.sobre {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('caminho-da-sua-imagem-sobre.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* No HTML da página Horários, use: <div class="header horario"> */
+.header.horario {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('caminho-da-sua-imagem-agenda.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+}
+
+/* --- Ajuste fino para a Tabela de Preços/Horários --- */
+.agenda table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+.agenda th {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 12px;
+}
+
+.agenda td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.agenda tr:nth-child(even) { background-color: #f2f2f2; }
+
+/* Configuração básica da tabela */
+.agenda table {
+    width: 90%;             /* Ocupa quase toda a largura do container */
+    max-width: 800px;       /* Evita que fique larga demais em monitores grandes */
+    border-collapse: collapse; /* Remove espaços duplos entre bordas */
+    margin-top: 20px;
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra suave para dar profundidade */
+    border-radius: 8px;
+    overflow: hidden;       /* Garante que a sombra siga o arredondamento */
+}
+
+/* Estilização do Cabeçalho (TH) */
+.agenda th {
+    background-color: #6c8c7d; /* Cor principal da sua marca */
+    color: white;
+    text-align: left;
+    padding: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+/* Estilização das Células (TD) */
+.agenda td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee; /* Linha divisória fina */
+    color: #444;
+}
+
+/* Efeito de Zebra (Linhas alternadas) */
+.agenda tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Efeito de Hover (Destaque ao passar o mouse) */
+.agenda tr:hover {
+    background-color: #f1f5ff;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para avisos de indisponibilidade */
+.agenda td:contains("Não há disponilidade") {
+    color: #d9534f;
+    font-style: italic;
+}
+
+.footer {
+    background-color: #2b3d31;
+    min-height: 150px;
+    padding: 20px;
+    color: white;
+
+}
+
+/* Seleciona o container que envolve as colunas de contato */
+.footer-container {
+    display: flex;             /* Ativa o modo flexbox */
+    justify-content: space-around; /* Distribui o espaço entre as colunas */
+    align-items: flex-start;   /* Alinha o conteúdo pelo topo */
+    flex-wrap: wrap;           /* Permite que as colunas quebrem linha em telas pequenas */
+    padding: 20px;
+    gap: 30px;                 /* Espaço entre as colunas */
+}
+
+/* Estilização básica para cada bloco de conteúdo */
+.footer-info, .footer-contato, .footer-horarios, .footer-social {
+    flex: 1;                   /* Faz cada coluna ocupar o mesmo espaço */
+    min-width: 200px;          /* Garante que não fiquem espremidas demais */
+}
+
+/* Estilo para a linha final de direitos autorais */
+.footer-direitos {
+    text-align: center;        /* Centraliza o texto de copyright */
+    border-top: 1px solid #ccc; /* Uma linha fina para separar */
+    margin-top: 20px;
+    padding-top: 10px;
+    width: 100%;
+}
+
+/* Remove as bolinhas das listas do footer */
+.footer-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Estiliza os links no footer */
+.footer-container a {
+    text-decoration: none;
+    color: inherit; /* Segue a cor do texto do projeto */
+}
